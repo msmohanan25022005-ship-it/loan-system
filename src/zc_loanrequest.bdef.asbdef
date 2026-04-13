@@ -1,0 +1,10 @@
+projection;
+strict ( 2 );
+
+define behavior for ZC_LoanRequest alias Loan
+{
+  // Expose the operations to the UI/Service
+  use create;
+  use update;
+  use delete;
+}

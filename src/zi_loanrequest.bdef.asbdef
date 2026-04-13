@@ -1,0 +1,17 @@
+unmanaged implementation in class zbp_i_loanrequest unique;
+strict ( 2 );
+
+define behavior for ZI_LoanRequest alias Loan
+lock master
+authorization master ( instance )
+// etag master CreatedAt " Optional: used for handling concurrent updates
+{
+  // 1. Define field controls
+  field ( readonly ) LoanId, CreatedBy, CreatedAt;
+  field ( mandatory ) ApplicantName, LoanAmount, Currency;
+
+  // 2. Define standard operations
+  create;
+  update;
+  delete;
+}

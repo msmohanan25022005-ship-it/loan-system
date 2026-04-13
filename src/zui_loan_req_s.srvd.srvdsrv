@@ -1,0 +1,4 @@
+@EndUserText.label: 'SSS'
+define service ZUI_LOAN_REQ_S {
+  expose ZC_LoanRequest as LoanRequest;
+}

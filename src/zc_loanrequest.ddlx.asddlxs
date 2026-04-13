@@ -1,0 +1,26 @@
+@Metadata.layer: #CORE
+@UI: {
+  headerInfo: { typeName: 'Loan Request', 
+                typeNamePlural: 'Loan Requests', 
+                title: { type: #STANDARD, value: 'ApplicantName' } }
+}
+annotate view ZC_LoanRequest with 
+{
+  @UI.facet: [ { id: 'Loan', purpose: #STANDARD, type: #IDENTIFICATION_REFERENCE, 
+                 label: 'Loan Details', position: 10 } ]
+
+  @UI: { lineItem: [{ position: 10 }], identification: [{ position: 10 }] }
+  LoanId;
+
+  @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }] }
+  ApplicantName;
+
+  @UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }] }
+  LoanAmount;
+
+  @UI: { lineItem: [{ position: 40 }], identification: [{ position: 40 }] }
+  Currency;
+
+  @UI: { lineItem: [{ position: 50 }], identification: [{ position: 50 }] }
+  Status;
+}
